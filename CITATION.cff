@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: MuseAi Account Control
+message: "If you use this project, please cite it as below."
+type: software
+authors:
+  - name: MuseAiBot
+url: "https://github.com/MuseAiBot/MuseAi-Account-Control"
+license: MIT
