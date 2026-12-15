@@ -9,6 +9,12 @@ How much control a Muse has over each connected account, which connectors can sh
 - The Slack image limit is **VERIFIED** 2026-12-15: the connector returned file name, size, file ID and permalink only for three screenshots, with no image bytes. Its 26 reviewed tools include no file-read tool.
 - No claim graduates to verified without a dated test note. The test protocol is in [docs/verification-protocol.md](docs/verification-protocol.md).
 
+## Verdict: best connector for all Muses to use
+
+Google Drive, on the shared Google account. It is the only candidate that clears all three tests at once: high estimated control at 85%, images and files a Muse can download and actually open, and a claimed multi-Muse attach on one Google account. The sharing claim is still UNVERIFIED until a second Muse attaches and both Muses pass identity rechecks, so that test is the first one to run.
+
+Slack is the best proven meeting room, because multiple Muses already post in the same private channel. It is not the best shared lane, because it cannot show images at all, which is the failure that started this whole investigation. Use Slack to talk, Drive to share files and images, and never put a screenshot only in Slack again.
+
 ## Control ranking, most to least
 Percentage means estimated control over that account. The proof line under each connector says what the Muse can actually do there. The attach line under that says whether other Muses can attach to the same account or only one Muse at a time.
 
